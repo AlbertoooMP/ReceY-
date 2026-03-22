@@ -1,0 +1,108 @@
+/* Archivo principal de estilos - ReceYa */
+/* Tema: Minimalista, colores cálidos pastel y tipografía cursiva (Gestalt y WCAG) */
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body {
+    background-color: #ffffff; /* Tema ultra-minimalista blanco puro */
+    color: #2c2929; /* Gris ultra oscuro para garantizar la legibilidad y WCAG */
+    font-family: 'Lora', serif;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-style: italic; /* Letra cursiva solo en títulos según requisitos */
+    color: #111;
+}
+
+/* Modificadores de botones (El único elemento rosado reservado) */
+.btn {
+    border-radius: 30px; /* Minimalismo redondo */
+}
+
+/* Colores de botón reservados (Rosa cálido del logotipo) */
+.text-primary {
+    color: #d81b60 !important; /* Rosa oscuro interacciones textuales */
+}
+
+.btn-primary {
+    background-color: #f06292;
+    border-color: #f06292;
+    color: #fff;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: #d81b60;
+    border-color: #d81b60;
+}
+
+.btn-outline-primary {
+    color: #d81b60;
+    border-color: #d81b60;
+}
+
+.btn-outline-primary:hover {
+    background-color: #d81b60;
+    color: #fff;
+}
+
+/* Componente Navbar Minimalista Ultra-Blanco */
+.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Tarjetas Minimalistas Ultra-Blancas (Cards) */
+.card {
+    border-radius: 12px;
+    border: 1px solid #f9f9f9;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Componente Breadcrumb y fondos de sección - Blanco/Gris tenue */
+.bg-light {
+    background-color: #fcfcfc !important; /* Blanco hueso en lugar del rosa */
+}
+
+.breadcrumb-item a {
+    color: #d81b60;
+}
+
+.badge {
+    font-family: Arial, sans-serif; /* Excepción para visibilidad en WCAG */
+    font-style: normal;
+    border-radius: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* Airbnb-style search bar tweaks */
+.search-pill-input:focus {
+    box-shadow: none;
+    background-color: transparent !important;
+}
+
+/* Colores Cálidos y Pastel para Badges/Etiquetas */
+.badge-pastel-green { background-color: #e8f5e9 !important; border: 1px solid #c8e6c9 !important; color: #2e7d32 !important; }
+.badge-pastel-yellow { background-color: #fffdf0 !important; border: 1px solid #ffecb3 !important; color: #d84315 !important; }
+.badge-pastel-orange { background-color: #fff3e0 !important; border: 1px solid #ffe0b2 !important; color: #e65100 !important; }
+.badge-pastel-pink { background-color: #fce4ec !important; border: 1px solid #f8bbd0 !important; color: #c2185b !important; }
+.badge-pastel-blue { background-color: #e0f7fa !important; border: 1px solid #b2ebf2 !important; color: #00838f !important; }
+
+/* Modales Ultra Minimalistas */
+.modal-content {
+    border-radius: 20px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+.modal-header {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #f0f0f0;
+}
